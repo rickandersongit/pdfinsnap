@@ -1,0 +1,68 @@
+export const TOOLS = [
+  {
+    slug: 'merge-pdf',
+    name: 'Merge PDF',
+    description: 'Combine multiple PDF files into one document',
+    icon: '🔗',
+    color: 'blue',
+    ready: true,
+  },
+  {
+    slug: 'compress-pdf',
+    name: 'Compress PDF',
+    description: 'Reduce PDF file size without losing quality',
+    icon: '🗜️',
+    color: 'green',
+    ready: true,
+  },
+  {
+    slug: 'split-pdf',
+    name: 'Split PDF',
+    description: 'Extract pages or split into separate files',
+    icon: '✂️',
+    color: 'orange',
+    ready: true,
+  },
+  {
+    slug: 'pdf-to-jpg',
+    name: 'PDF to JPG',
+    description: 'Convert PDF pages to JPG images',
+    icon: '🖼️',
+    color: 'purple',
+    ready: true,
+  },
+  {
+    slug: 'jpg-to-pdf',
+    name: 'JPG to PDF',
+    description: 'Combine images into a single PDF file',
+    icon: '📄',
+    color: 'pink',
+    ready: true,
+  },
+  {
+    slug: 'rotate-pdf',
+    name: 'Rotate PDF',
+    description: 'Rotate pages to fix orientation',
+    icon: '🔄',
+    color: 'yellow',
+    ready: true,
+  },
+  {
+    slug: 'watermark-pdf',
+    name: 'Watermark PDF',
+    description: 'Add text or image watermark to PDF',
+    icon: '💧',
+    color: 'cyan',
+    ready: true,
+  },
+  {
+    slug: 'pdf-to-text',
+    name: 'PDF to Text',
+    description: 'Extract text content from any PDF',
+    icon: '📝',
+    color: 'red',
+    ready: true,
+  },
+] as const
+
+export type Tool = (typeof TOOLS)[number]
